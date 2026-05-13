@@ -1,0 +1,6 @@
+{
+  "name": "Nova Live",
+  "description": "A sassy, witty, and flirty real-time AI voice assistant with a distinct personality.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
